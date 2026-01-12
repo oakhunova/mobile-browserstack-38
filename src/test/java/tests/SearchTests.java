@@ -23,7 +23,7 @@ public class SearchTests extends TestBase {
 
     @Test
     void unSuccessfulArticleSearchTest() {
-        step("Search for the article", () -> {
+        step("Поиск статьи с ошибкой", () -> {
             $(accessibilityId("Search Wikipedia")).click();
             $(id("org.wikipedia.alpha:id/search_src_text")).sendKeys("Skateboard");
             $$(id("org.wikipedia.alpha:id/page_list_item_title")).get(0).click();
